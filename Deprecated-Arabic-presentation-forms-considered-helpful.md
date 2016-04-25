@@ -25,8 +25,9 @@ However, some author might wish to use these forms for cases where such as:
         e.g. "...In memory, W3C المغرب is stored W3C ا ﻟ ﻣ ﻐ ﺮ ب in typing order..."
         for some pedagogical reason, show separate ligature letters.
 
-3    Force ligatures for aesthetic or some reason, when fonts doesn't permit
-         example: ![ligature Lam+Meem same color](http://www.w3c.org.ma/Tests/Deprec/images/case5.png)Lam+Meem have same color, when each letter (or glyph)  has different color. Compare with ![Lam+Meem ligature two colors](http://www.w3c.org.ma/Tests/Deprec/images/case3.png)
+3    Force ligatures for aesthetic or some reason, when fonts doesn't permit.
+        
+Example: ![ligature Lam+Meem same color](http://www.w3c.org.ma/Tests/Deprec/images/case5.png)Lam+Meem have same color, when each letter (or glyph)  has different color. Compare with ![Lam+Meem ligature two colors](http://www.w3c.org.ma/Tests/Deprec/images/case3.png)
 
 4    Force mandatory ligature not done because of marks, case 3 above
 
