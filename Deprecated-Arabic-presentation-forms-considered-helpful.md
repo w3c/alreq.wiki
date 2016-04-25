@@ -7,8 +7,11 @@ The presentation forms are present only for compatibility with older standards, 
 However, some author might wish to use these forms for cases where such as:
 
 1 Force joining letter in some old tools where joining doesn't occur, or when rendering tools don't join letters marked-up separately (e.g. as colored letters). ![Colored groups of letters joined](http://www.w3c.org.ma/Tests/Deprec/images/almaghreb-good.jpg) vs. ![Colored groups of letters not joined](http://www.w3c.org.ma/Tests/Deprec/images/almaghreb-bad.jpg)
+
 2 Stylistic need, when some font doesn't render some optional ligatures, or need for some calligraphic letters (...). ![Mohamed without Ligature](http://www.w3c.org.ma/Tests/Deprec/images/mohamedWithoutLigature.jpg) vs. ![Mohamed with Ligature](http://www.w3c.org.ma/Tests/Deprec/images/mohamedWithLigature.jpg) where  Meem+Heh+Meem ligature (U+FD8A ![Meem Heh Meem Ligature](http://www.w3c.org.ma/Tests/Deprec/images/mohamLigature.jpg)) is used.
+
 3 Mandatory ligatures may not be done by some typefaces (marked Lamalef is written Lam and Alef in 'Traditonal Arabic' and may be other fonts). ![Al Aan without Ligature](http://www.w3c.org.ma/Tests/Deprec/images/al-aan-withoutLigature.jpg) vs. ![Al Aan with Ligature](http://www.w3c.org.ma/Tests/Deprec/images/al-aan-withLigature.jpg)
+
 4 etc. @@
 
 ## Some pro and cons for Presentation Forms ##
@@ -24,6 +27,8 @@ However, some author might wish to use these forms for cases where such as:
          example: ![ligature Lam+Meem same color](http://www.w3c.org.ma/Tests/Deprec/images/case5.png)Lam+Meem have same color, when each letter (or glyph)  has different color. Compare with ![Lam+Meem ligature two colors](http://www.w3c.org.ma/Tests/Deprec/images/case3.png)
 
 4    Force mandatory ligature not done because of marks, case 3 above
+
 5   Use a tool which doesn't join letters, case 1 above
+
 6    @@...
 
