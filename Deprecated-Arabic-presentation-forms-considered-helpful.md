@@ -20,6 +20,7 @@ However, some author might wish to use these forms for cases where such as:
 
 
 1    Color different letters/parts of a word.
+
 2    Show isolated letters for some purpose (logical memory  )
         e.g. "...In memory, W3C المغرب is stored W3C ا ﻟ ﻣ ﻐ ﺮ ب in typing order..."
         for some pedagogical reason, show separate ligature letters.
