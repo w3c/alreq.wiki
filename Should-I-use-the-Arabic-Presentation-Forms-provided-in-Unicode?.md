@@ -10,4 +10,4 @@ Doing so means that your content can be understood better by applications, espec
 
 The Unicode Standard contains two blocks of presentation forms for Arabic, [Arabic Presentation Forms-A](http://www.unicode.org/charts/PDF/UFB50.pdf), and [Arabic Presentation Forms-B](http://www.unicode.org/charts/PDF/UFE70.pdf).  The characters in these blocks are contextually-determined joining forms, ligatures, letter+diacritic combinations, etc., such as <span class="uname">U+FB75 ARABIC LETTER DYEH MEDIAL FORM</span> and <span class="uname">U+FC76   ARABIC LIGATURE THEH WITH REH FINAL FORM</span>.
 
-If you want to prevent joining that would normally happen by default, for example in the Persian word <span lang="fa">مؤمن‌آباد</span>, you should use <span class="uname">U+200C   ZERO WIDTH NON-JOINER</span>.
+If you want to prevent joining that would normally happen by default, for example in the Persian word <span lang="fa">یونی‌کُد</span>, you should use <span class="uname">U+200C   ZERO WIDTH NON-JOINER</span>.
