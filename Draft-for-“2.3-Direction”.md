@@ -24,7 +24,7 @@ Inside each run, all the characters follow the same order. The runs themselves a
 
 ![](https://www.dropbox.com/s/qb3y9pzf5vdnlih/order-of-directional-runs.svg?dl=1)
 
-**Figure 3:** Effect of base direction on the order of runs
+**Figure 3:** The effect of base direction on the order of runs
 
 Unicode has a “bidi category” property defined for each character that is used to determine the direction of each character. All the Arabic letters are marked as right-to-left characters, while Latin characters have the left-to-right category.
 
