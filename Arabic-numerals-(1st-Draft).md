@@ -28,7 +28,7 @@ Arabic numbers are written left to right, and are read in Arabic in different wa
   423 four hundreds and three and twenty  
 23423 (three and twenty) thousands and four hundreds and three and twenty  
 
-Although this is about how different languages read their texts, but numbers might be written in whole letters (official tax documents, checks etc.) and this is worth to mention.
+Although this is about how different languages read their texts, but numbers might be written in all letters (cf. money an payment documents, checks etc.) and this is worth to mention.
 
 Numbers has an impact in Bidi texts. They are classified "Weak Characters" with regards to Bidi algorithm (with other associated Characters like math or financial symbols).  This means that a particular attention should be given to them.
 
