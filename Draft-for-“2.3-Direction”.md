@@ -1,3 +1,5 @@
+## Direction
+
 Arabic script is written from right to left. Numbers, even Arabic numbers, are written from left to right, as is text in a script that is normally left-to-right.
 
 When the main script is Arabic, the layout and structure of pages and documents are also set from right to left.
@@ -6,24 +8,23 @@ When the main script is Arabic, the layout and structure of pages and documents 
 
 A brief overview of the bidirectional (“bidi” for short) algorithm follows, because the direction is an essential part of how Arabic script is used.
 
-The logical order of a text is the order in which its characters are usually typed and read. This is the order used for saving texts in digital format. This visual order is the order of characters when the text is represented in its written form. Figure 1 shows the difference between the two, with logical order visualized from left to right. The goal of the bidi algorithm is to convert the logical order to visual order to prepare the texts for rendering.
+The characters of a text are digitally stored and transferred in the same order that they are typed by a user. This is the order in which the text is read and pronounced by people and held in memory by software applications.
+
+But the order used when displaying text is different. The purpose of the bidi algorithm is to find display positions for the characters of a text. These positions are solely used for displaying texts. The difference between these two orders is shown in Figure 1.
 
 ![](https://www.dropbox.com/s/8omtgkg80cys1u6/logical-visual-order.svg?dl=1)
-
-**Figure 1:** Logical and visual order
+**Figure 1:** The bidi algorithm finds display position of characters
 
 An initial step of the process involves determining each paragraph’s “base direction”: whether the paragraph is left-to-right or right-to-left. The base direction is either explicitly set by the author, inherited from the page, or (typically for user-generated content) detected based on the content of the paragraph. The base direction has two important uses later in the process.
 
 The next step is to split the text into “directional runs”. Each directional run is a sequence of characters with the same direction.
 
 ![](https://www.dropbox.com/s/kfz4y9w7khq7qh2/directional-runs.svg?dl=1)
-
 **Figure 2:** Splitting a text into 3 directional runs
 
 Inside each run, all the characters follow the same order. The runs themselves are ordered for visual representation from left to right or from right to left, depending on the base direction of the paragraph. Figure 3 demonstrates an example of this. This is the first effect of the base direction.
 
 ![](https://www.dropbox.com/s/qb3y9pzf5vdnlih/order-of-directional-runs.svg?dl=1)
-
 **Figure 3:** The effect of base direction on the order of runs
 
 Unicode has a “bidi category” property defined for each character that is used to determine the direction of each character. All the Arabic letters are marked as right-to-left characters, while Latin characters have the left-to-right category.
