@@ -1,4 +1,6 @@
-# Merged on July 26th #
+# Merged on July 26th, 2016 #
+
+Further changes should be done to the section 2.3 in [editors' draft](http://w3c.github.io/alreq/#h_direction). 
 
 ## Direction
 
