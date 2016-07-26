@@ -1,3 +1,5 @@
+# Merged on July 26th #
+
 ## Direction
 
 Arabic script is written from right to left. Numbers, even Arabic numbers, are written from left to right, as is text in a script that is normally left-to-right.
