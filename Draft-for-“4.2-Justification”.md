@@ -18,6 +18,20 @@ Depending solely on this mechanism for aligning lines in a justified paragraph c
 
 ### Adjusting Intra-Word Spaces
 
+This solution alters the space between letters of each word to change the width of the text. Like adjusting inter-word spaces, this is used for Latin scripts as well, but using it for Arabic script involves considerations specific to Arabic.
+
+The first consideration is to exclude the spaces between joined letters, which, obviously, can ruin the cursive joining of the letters.
+
+![](https://www.dropbox.com/s/ha4ew06h8f4vcjb/spacing-joined-letters.svg?dl=1)
+
+**Figure 2:** Adjusting space between joined creates unwanted results.
+
+As a result, inter-word spacing can only happen between groups of letters in a word that are not joined.
+
+![](https://www.dropbox.com/s/qtpej6ve688xbl6/adjusting-intra-word-spaces.svg?dl=1)
+
+**Figure 3:** Altering intra-word spaces between unjoined letter s (**TODO:** Use an image that has some joined letters too.)
+
 **TODO**
 
 ### Alternative Shapes
@@ -52,5 +66,6 @@ Depending solely on this mechanism for aligning lines in a justified paragraph c
 - Thomas Milo’s “Arabic script and typography: A brief historical view”
 - [Tasmeem Manual](http://www.decotype.com/pdfs/Tasmeem_Manual.pdf)
 - [Justifying Text using Cascading Style Sheets (CSS) in Internet Explorer 5.5](https://www.microsoft.com/middleeast/msdn/JustifyingText-CSS.aspx)
+- **TODO:** Improve the images.
 
 ***
