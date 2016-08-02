@@ -6,30 +6,38 @@ In Arabic there are six mechanisms for changing the width of a line of text. Eac
 
 ### Adjusting Inter-Word Spaces
 
-This is the same mechanism widely used when for justifying Latin scripts, where the width of the spaces between the words can be increased or decreased to change the width of the line.
+This is the same mechanism widely used when justifying Latin scripts, where the width of the spaces between the words can be increased or decreased to change the width of the line.
+
+![](https://www.dropbox.com/s/2i57ui1iewxuv0o/adjusting-inter-word-spaces.svg?dl=1)
+
+**Figure 1:** Aligning lines by increasing and decreasing spaces between the words.
 
 Minimum and maximum widths define boundaries for how much spaces can be shrunk or stretched. When it is not possible to stay within these values, the spaces stretch pass the maximum width.
 
-In general, shrinking and stretching spaces beyond a minimal value can lead to unpleasant results.
-
-**TODO**
+Depending solely on this mechanism for aligning lines in a justified paragraph can lead to unpleasant results, such as rivers (multiple stretched spaces appearing vertically close to each other and forming a white gap inside the paragraph) and uneven distribution of spaces between different lines. Hence, typographers generally use other mechanisms as well to minimize the effect of adjusting inter-word spaces.
 
 ### Adjusting Intra-Word Spaces
+
 **TODO**
 
 ### Alternative Shapes
+
 **TODO**
 
 ### Ligatures
+
 **TODO**
 
-### Elongation
+### Kashida
+
 **TODO**
 
 ### Tatweel
+
 **TODO**
 
-### Combination of the mechanisms
+### Combination of the Mechanisms
+
 **TODO**
 
 ***
@@ -37,7 +45,7 @@ In general, shrinking and stretching spaces beyond a minimal value can lead to u
 ### Notes, Links, …
 
 - Drop “elongation” from title of this section. It’s one of the mechanisms used for justification.
-- Prefer “elongation” to “kashida,” as the latter is sometimes used as a synonym for “tatweel” too.
+- Make sure “elongation,” “kashida,” and “tatweel,” have correct definitions in our glossary.
 - [Discussion at ALReq meeting on 28 June, 2016](http://www.w3.org/2016/06/28-alreq-minutes.html)
 - [Justify Just or Just Justify](http://quod.lib.umich.edu/j/jep/3336451.0013.105?rgn=main;view=fulltext)
 - [Arabic text justification](http://www.tug.org/TUGboat/tb27-2/tb87benatia.pdf)
