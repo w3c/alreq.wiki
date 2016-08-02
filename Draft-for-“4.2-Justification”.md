@@ -28,13 +28,23 @@ The first consideration is to exclude the spaces between joined letters, which, 
 
 As a result, inter-word spacing can only happen between groups of letters in a word that are not joined.
 
-![](https://www.dropbox.com/s/qtpej6ve688xbl6/adjusting-intra-word-spaces.svg?dl=1)
+![](https://www.dropbox.com/s/fvmozfhv39pusql/adjusting-intra-word-spaces.png?dl=1)
 
-**Figure 3:** Altering intra-word spaces between unjoined letter s (**TODO:** Use an image that has some joined letters too.)
+**Figure 3:** Altering intra-word spaces between unjoined letters.
 
 Depending on the writing style and the typeface in use, different amounts of alteration to the intra-word space is acceptable for Arabic. Some writing styles allow more liberal adjustments to the closeness of the letter groups, while others can only accept small adjustments in this regard.
 
 ### Alternative Shapes
+
+In addition to the four joining forms (isolated, initial, medial, and final), each Arabic letter can come with different shapes while preserving its joining form. For instance, a typeface or writing style can offer two or more shapes for the final form of a single letter.
+
+These variant shapes usually have variant widths and hence can be used to adjust the width of the line.
+
+![](https://www.dropbox.com/s/eqhrfjkmc4kl602/alternative-letter-shapes.png?dl=1)
+
+**Figure 4:** Three alternative shapes for changing the width of the text.
+
+
 
 **TODO**
 
