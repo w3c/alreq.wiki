@@ -24,7 +24,7 @@ The first consideration is to exclude the spaces between joined letters, which, 
 
 ![](https://www.dropbox.com/s/ha4ew06h8f4vcjb/spacing-joined-letters.svg?dl=1)
 
-**Figure 2:** Adjusting space between joined creates unwanted results.
+**Figure 2:** Adjusting space between joined letters creates unwanted results.
 
 As a result, inter-word spacing can only happen between groups of letters in a word that are not joined.
 
@@ -32,7 +32,7 @@ As a result, inter-word spacing can only happen between groups of letters in a w
 
 **Figure 3:** Altering intra-word spaces between unjoined letter s (**TODO:** Use an image that has some joined letters too.)
 
-**TODO**
+Depending on the writing style and the typeface in use, different amounts of alteration to the intra-word space is acceptable for Arabic. Some writing styles allow more liberal adjustments to the closeness of the letter groups, while others can only accept small adjustments in this regard.
 
 ### Alternative Shapes
 
