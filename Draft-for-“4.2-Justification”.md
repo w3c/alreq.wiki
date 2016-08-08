@@ -20,19 +20,11 @@ Depending solely on this mechanism for aligning lines in a justified paragraph c
 
 ### Adjusting Intra-Word Spaces
 
-This solution alters the space between letters of each word to change the width of the text. Like adjusting inter-word spaces, this is used for Latin scripts as well, but using it for Arabic script involves considerations specific to Arabic.
-
-The first consideration is to exclude the spaces between joined letters, which, obviously, can ruin the cursive joining of the letters.
-
-![](https://www.dropbox.com/s/ha4ew06h8f4vcjb/spacing-joined-letters.svg?dl=1)
-
-**Figure 2:** Adjusting space between joined letters creates unwanted results.
-
-As a result, inter-word spacing can only happen between groups of letters in a word that are not joined.
+This solution alters the space between letters of each word to change the width of the text. Like adjusting inter-word spaces, this is used for Latin scripts as well, but using it for Arabic script involves considerations specific to Arabic, as noted in Joining and Intra-Word Spaces.
 
 ![](https://www.dropbox.com/s/fvmozfhv39pusql/adjusting-intra-word-spaces.png?dl=1)
 
-**Figure 3:** Altering intra-word spaces between unjoined letters.
+**Figure 2:** Altering intra-word spaces between unjoined letters.
 
 Depending on the writing style and the typeface in use, different amounts of alteration to the intra-word space is acceptable for Arabic. Some writing styles allow more liberal adjustments to the closeness of the letter groups, while others can only accept small adjustments in this regard.
 
@@ -44,7 +36,7 @@ These variant shapes usually have variant widths and hence can be used to adjust
 
 ![](https://www.dropbox.com/s/eqhrfjkmc4kl602/alternative-letter-shapes.png?dl=1)
 
-**Figure 4:** Three alternative shapes for changing the width of the text.
+**Figure 3:** Three alternative shapes for changing the width of the text.
 
 **TODO**
 
