@@ -4,6 +4,8 @@ Of the four basic justification methods (flush left, flush right, justified, and
 
 In Arabic there are six mechanisms for changing the width of a line of text. Each one has its limitations and considerations on when and how it can be applied. Furthermore, different typographers and calligraphers have divergent preferences for these mechanisms.
 
+These mechanisms are not exclusive. Quite the contrary, they are  commonly used simultaneously to produce better justified paragraphs. Combination of these mechanisms is discussed in Combination of the Mechanisms.
+
 ### Adjusting Inter-Word Spaces
 
 This is the same mechanism widely used when justifying Latin scripts, where the width of the spaces between the words can be increased or decreased to change the width of the line.
@@ -43,8 +45,6 @@ These variant shapes usually have variant widths and hence can be used to adjust
 ![](https://www.dropbox.com/s/eqhrfjkmc4kl602/alternative-letter-shapes.png?dl=1)
 
 **Figure 4:** Three alternative shapes for changing the width of the text.
-
-
 
 **TODO**
 
