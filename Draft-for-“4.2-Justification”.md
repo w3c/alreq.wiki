@@ -48,7 +48,7 @@ An advantage of using alternative letter shapes when justifying paragraphs is th
 
 But excessive use of alternative shapes, such as using multiple very wide alternatives close to each other, can create unnatural results.
 
-It is not possible to justify paragraphs using only alternative letter shapes, because these shapes have predefined widths. For example, if a line should get 25 points wider, it is impossible to achieve that by using alternative letter shapes that are, say, 10 or 20 or 30 points wider than the default shapes. But these shapes can make the lines closer to the required with, thus reducing the usage of other mechanisms.
+It is not possible to justify paragraphs using only alternative letter shapes, because these shapes have predefined widths. For example, if a line should get 25 points wider, it is impossible to achieve that by using alternative letter shapes that are, say, 10 or 20 or 30 points wider than the default shapes. But these shapes can make the lines closer to the required width, thus reducing the usage of other mechanisms.
 
 **TODO:** Is it possible to say which OpenType tables describe these shapes?
 
