@@ -1,16 +1,12 @@
 ## Justification
 
-Of the four basic justification methods (flush left, flush right, justified, and centered), justified is the most challenging, as it requires changing the widths of the lines to a pre-defined measure.
+Of the four basic justification methods (flush left, flush right, justified, and centered), justified is the most challenging, as it requires changing the widths of the lines to a pre-defined measure. “Measure” refers to the width of a column of text. In a justified paragraph the width of all the lines should be the same as the paragraph’s measure (except, of course, the list line).
 
 In Arabic there are six mechanisms for changing the width of a line of text. Each one has its limitations and considerations on when and how it can be applied. Furthermore, different typographers and calligraphers have divergent preferences for these mechanisms.
 
+An important factor in the application of these mechanisms is they success in creating an even “color”. The color of the text refers to the amount of ink/blackness used to print or show a block of text. Color describes the density of the text against its background. Poorly justifying paragraphs can create uneven distribution of color.
+
 These mechanisms are not exclusive. Quite the contrary, they are  commonly used simultaneously to produce better justified paragraphs. Combination of these mechanisms is discussed in Combination of the Mechanisms.
-
-The terms “measure” and “color” are frequently used in the following sections.
-
-The width of a column of text is called its “measure”. In a justified paragraph the width of all the lines should be the same as the paragraph’s measure (except, of course, of the list line).
-
-The “color” of the text refers to the amount of ink/blackness used to print or show a block of text. Color describes the density of the text against its background. Poorly justifying paragraphs can create uneven distribution of color. Avoiding that is one of the goals when using the following mechanisms for justifying paragraphs.
 
 ### Adjusting Inter-Word Spaces
 
@@ -50,7 +46,7 @@ An advantage of using alternative letter shapes when justifying paragraphs is th
 
 But excessive use of alternative shapes, such as using multiple very wide alternatives close to each other, can create unnatural results.
 
-It is not possible to justify paragraphs using only alternative letter shapes, because these shapes have predefined widths. For example, if a line should get 25 points wider, it is impossible to achieve that by using alternative letter shapes that are, say, 10 or 20 or 30 points wider than the default shapes. But these shapes can make the lines closer to the required with, thus reducing the usage of other mechanisms.
+It is not possible to justify paragraphs using only alternative letter shapes, because these shapes have predefined widths. For example, if a line should get 25 points wider, it is impossible to achieve that by using alternative letter shapes that are, say, 10 or 20 or 30 points wider than the default shapes. But these shapes can make the lines closer to measure, thus reducing the usage of other mechanisms.
 
 **TODO:** Is it possible to say which OpenType tables describe these shapes?
 
