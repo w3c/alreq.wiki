@@ -24,6 +24,8 @@ Depending solely on this mechanism for aligning lines in a justified paragraph c
 
 This solution alters the space between letters of each word to change the width of the text. Like adjusting inter-word spaces, this is used for Latin scripts as well, but using it for Arabic script involves considerations specific to Arabic, as noted in Joining and Intra-Word Spaces.
 
+(ri: i suggest adding something like the following:  The principal consideration is that gaps between characters only exist for those letters that join only to the right, such as ....  Adjustment of intra-word space is not relevant where one letter is joined to its neighbour.)
+
 ![](https://www.dropbox.com/s/fvmozfhv39pusql/adjusting-intra-word-spaces.png?dl=1)
 
 **Figure 2:** Altering intra-word spaces between unjoined letters.
