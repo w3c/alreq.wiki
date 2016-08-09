@@ -32,6 +32,8 @@ This solution alters the space between letters of each word to change the width 
 
 Depending on the writing style and the typeface in use, different amounts of alteration to the intra-word space is acceptable for Arabic. Some writing styles allow more liberal adjustments to the closeness of the letter groups, while others can only accept small adjustments in this regard.
 
+(ri: I think that intra-word spacing is much less common and involves much smaller adjustments than what we are talking about when we look at inter-word spacing.  It may be worthwhile to mention that(?))
+
 ### Alternative Shapes
 
 In addition to the four joining forms (isolated, initial, medial, and final), each Arabic letter can come with different shapes while preserving its joining form. For instance, a typeface or writing style can offer two or more shapes for the final form of a single letter.
