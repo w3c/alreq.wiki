@@ -36,7 +36,7 @@ In addition to the four joining forms (isolated, initial, medial, and final), ea
 
 These variant shapes usually have variant widths and hence can be used to adjust the width of the line.
 
-![](https://www.dropbox.com/s/eqhrfjkmc4kl602/alternative-letter-shapes.png?dl=1)
+![](https://www.dropbox.com/s/ccbpz04pzca6bzu/alternative-letter-shapes-kaaf-2.gif?dl=1)
 
 **Figure 3:** Three alternative shapes for changing the width of the text.
 
