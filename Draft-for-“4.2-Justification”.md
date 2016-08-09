@@ -6,6 +6,12 @@ In Arabic there are six mechanisms for changing the width of a line of text. Eac
 
 These mechanisms are not exclusive. Quite the contrary, they are  commonly used simultaneously to produce better justified paragraphs. Combination of these mechanisms is discussed in Combination of the Mechanisms.
 
+The terms “measure” and “color” are frequently used in the following sections.
+
+The width of a column of text is called its “measure”. In a justified paragraph the width of all the lines should be the same as the paragraph’s measure (except, of course, of the list line).
+
+The “color” of the text refers to the amount of ink/blackness used to print or show a block of text. Color describes the density of the text against its background. Poorly justifying paragraphs can create uneven distribution of color. Avoiding that is one of the goals when using the following mechanisms for justifying paragraphs.
+
 ### Adjusting Inter-Word Spaces
 
 This is the same mechanism widely used when justifying Latin scripts, where the width of the spaces between the words can be increased or decreased to change the width of the line.
@@ -18,21 +24,17 @@ A minimum width is defined for how much the space can be shrunk, because putting
 
 Stretching the space too wide is also undesirable, but is utilized as a last resort when it is not possible to use other solutions to make fully justified paragraphs. In some applications a maximum width for the inter-word space is defined as a soft limit (compared to minimum width which is a hard limit). Reaching the maximum width makes the software to try to use other solutions for justification. If no other solution could yield the required result, the software would fall back to inter-word spacing and stretch the space past the maximum width.
 
-Depending solely on this mechanism for aligning lines in a justified paragraph can lead to unpleasant results, such as rivers (multiple stretched spaces appearing vertically close to each other and forming a white gap inside the paragraph) and uneven distribution of spaces between different lines. Hence, typographers generally use other mechanisms as well to minimize the effect of adjusting inter-word spaces.
+Depending solely on this mechanism for aligning lines in a justified paragraph can lead to unpleasant results, such as rivers (multiple stretched spaces appearing vertically close to each other and forming a white gap inside the paragraph) and uneven distribution of color in the paragraph. Hence, typographers generally use other mechanisms as well to minimize the effect of adjusting inter-word spaces.
 
 ### Adjusting Intra-Word Spaces
 
 This solution alters the space between letters of each word to change the width of the text. Like adjusting inter-word spaces, this is used for Latin scripts as well, but using it for Arabic script involves considerations specific to Arabic, as noted in Joining and Intra-Word Spaces.
-
-(ri: i suggest adding something like the following:  The principal consideration is that gaps between characters only exist for those letters that join only to the right, such as ....  Adjustment of intra-word space is not relevant where one letter is joined to its neighbour.)
 
 ![](https://www.dropbox.com/s/fvmozfhv39pusql/adjusting-intra-word-spaces.png?dl=1)
 
 **Figure 2:** Altering intra-word spaces between unjoined letters.
 
 Depending on the writing style and the typeface in use, different amounts of alteration to the intra-word space is acceptable for Arabic. Some writing styles allow more liberal adjustments to the closeness of the letter groups, while others can only accept small adjustments in this regard.
-
-(ri: I think that intra-word spacing is much less common and involves much smaller adjustments than what we are talking about when we look at inter-word spacing.  It may be worthwhile to mention that(?))
 
 ### Alternative Shapes
 
@@ -48,11 +50,13 @@ An advantage of using alternative letter shapes when justifying paragraphs is th
 
 But excessive use of alternative shapes, such as using multiple very wide alternatives close to each other, can create unnatural results.
 
-It is not possible to justify paragraphs using only alternative letter shapes, because these shapes have predefined widths. For example, if a line should get 25 points wider, it is impossible to achieve that by using alternative letter shapes that are, say, 10 or 20 or 30 points wider than the default shapes. But these shapes can make the lines closer to the required width, thus reducing the usage of other mechanisms.
+It is not possible to justify paragraphs using only alternative letter shapes, because these shapes have predefined widths. For example, if a line should get 25 points wider, it is impossible to achieve that by using alternative letter shapes that are, say, 10 or 20 or 30 points wider than the default shapes. But these shapes can make the lines closer to the required with, thus reducing the usage of other mechanisms.
 
 **TODO:** Is it possible to say which OpenType tables describe these shapes?
 
 ### Ligatures
+
+Besides mandatory ligatures, Arabic typefaces can include a number of optional ones. These ligatures can be used in justification, because they usually reduce the width of the words.
 
 **TODO**
 
@@ -73,10 +77,7 @@ It is not possible to justify paragraphs using only alternative letter shapes, b
 ### Notes, Links, …
 
 - Drop “elongation” from title of this section. It’s one of the mechanisms used for justification.
-- Make sure “elongation,” “kashida,” and “tatweel,” have correct definitions in our glossary.
-- Talk about the color of the paragraph.
-- Talk about measure.
-- Make sure “measure” is correctly translated into Persian.
+- Make sure these terms have correct definitions and translations in our glossary: elongation, kashida, tatweel, measure, color, river
 - [Discussion at ALReq meeting on 28 June, 2016](http://www.w3.org/2016/06/28-alreq-minutes.html)
 - [Justify Just or Just Justify](http://quod.lib.umich.edu/j/jep/3336451.0013.105?rgn=main;view=fulltext)
 - [Arabic text justification](http://www.tug.org/TUGboat/tb27-2/tb87benatia.pdf)
