@@ -38,7 +38,7 @@ These variant shapes usually have variant widths and hence can be used to adjust
 
 ![](https://www.dropbox.com/s/oe7mzpfi6g6v0ln/alternative-letter-shapes.jpeg?dl=1)
 
-**Figure 3:** Three alternative shapes for changing the width of the text.
+**Figure 3:** Alternative shapes for changing the width of the text.
 
 An advantage of using alternative letter shapes when justifying paragraphs is that it does not involve modifying default properties of the typeface (width of space or other characters). Instead, it is using shapes that are part of the typeface and are in harmony with other shapes in the lines.
 
