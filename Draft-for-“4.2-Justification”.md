@@ -36,11 +36,17 @@ In addition to the four joining forms (isolated, initial, medial, and final), ea
 
 These variant shapes usually have variant widths and hence can be used to adjust the width of the line.
 
-![](https://www.dropbox.com/s/ccbpz04pzca6bzu/alternative-letter-shapes-kaaf-2.gif?dl=1)
+![](https://www.dropbox.com/s/oe7mzpfi6g6v0ln/alternative-letter-shapes.jpeg?dl=1)
 
 **Figure 3:** Three alternative shapes for changing the width of the text.
 
-**TODO**
+An advantage of using alternative letter shapes when justifying paragraphs is that it does not involve modifying default properties of the typeface (width of space or other characters). Instead, it is using shapes that are part of the typeface and are in harmony with other shapes in the lines.
+
+But excessive use of alternative shapes, such as using multiple very wide alternatives close to each other, can create unnatural results.
+
+It is not possible to justify paragraphs using only alternative letter shapes, because these shapes have predefined widths. For example, if a line should get 25 points wider, it is impossible to achieve that by using alternative letter shapes that are, say, 10 or 20 or 30 points wider than the default shapes. But these shapes can make the lines closer to the required with, thus reducing the usage of other mechanisms.
+
+**TODO:** Is it possible to say which OpenType tables describe these shapes?
 
 ### Ligatures
 
@@ -64,6 +70,9 @@ These variant shapes usually have variant widths and hence can be used to adjust
 
 - Drop “elongation” from title of this section. It’s one of the mechanisms used for justification.
 - Make sure “elongation,” “kashida,” and “tatweel,” have correct definitions in our glossary.
+- Talk about the color of the paragraph.
+- Talk about measure.
+- Make sure “measure” is correctly translated into Persian.
 - [Discussion at ALReq meeting on 28 June, 2016](http://www.w3.org/2016/06/28-alreq-minutes.html)
 - [Justify Just or Just Justify](http://quod.lib.umich.edu/j/jep/3336451.0013.105?rgn=main;view=fulltext)
 - [Arabic text justification](http://www.tug.org/TUGboat/tb27-2/tb87benatia.pdf)
