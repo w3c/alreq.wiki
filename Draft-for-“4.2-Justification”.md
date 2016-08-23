@@ -30,9 +30,7 @@ This solution alters the space between letters of each word to change the width 
 
 **Figure 2:** Altering intra-word spaces between unjoined letters.
 
-Depending on the writing style and the typeface in use, different amounts of alteration to the intra-word space is acceptable for Arabic. Some writing styles allow more liberal adjustments to the closeness of the letter groups, while others can only accept small adjustments in this regard.
-
->(ri: I think that intra-word spacing is much less common and involves much smaller adjustments than what we are talking about when we look at inter-word spacing.  It may be worthwhile to mention that(?))
+Depending on the writing style and the typeface in use, different amounts of alteration to the intra-word space is acceptable for Arabic. Some writing styles allow more liberal adjustments to the closeness of the letter groups, while others can only accept small adjustments in this regard. In any case, much smaller adjustments can be used for intra-word spacing in comparison for inter-word spacing, which naturally is wider and tolerate bigger adjustments.
 
 ### Alternative Shapes
 
