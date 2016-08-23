@@ -50,13 +50,13 @@ It is not possible to justify paragraphs using only alternative letter shapes, b
 
 ### Ligatures
 
-Some Arabic fonts, following the writing styles that—either occasionally or always—use special shapes when joining certain letters, provide a rich number of ligatures. These ligatures give can be used in paragraph justification, since they usually reduce the widths of the words.
+Some Arabic fonts, following the writing styles that use special shapes when joining certain letters, provide a rich number of ligatures. These ligatures can be used in paragraph justification, since they usually reduce the widths of the words.
 
 ![](https://www.dropbox.com/s/fm23gxk8ttm0uqd/different-ligatures.jpeg?dl=1)
 
 **Figure 4:** Various ligatures reducing the widths of the words
 
-But existence of the ligatures in a font does not mean that they can be used freely. A font my provide some of its ligatures for creating an artistic style, which would be unsuitable for text requiring optimum legibility.
+But existence of the ligatures in a font does not mean that they can be used freely. A font may provide some of its ligatures for creating an artistic style, which would be unsuitable for texts requiring optimum legibility.
 
 For that reason, the user should be able to select which sets of ligatures can be used for justification. Fonts can offer predefined sets of ligatures to simplify this process.
 
