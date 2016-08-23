@@ -48,13 +48,17 @@ But excessive use of alternative shapes, such as using multiple very wide altern
 
 It is not possible to justify paragraphs using only alternative letter shapes, because these shapes have predefined widths. For example, if a line should get 25 points wider, it is impossible to achieve that by using alternative letter shapes that are, say, 10 or 20 or 30 points wider than the default shapes. But these shapes can make the lines closer to measure, thus reducing the usage of other mechanisms.
 
-**TODO:** Is it possible to say which OpenType tables describe these shapes?
-
 ### Ligatures
 
-Besides mandatory ligatures, Arabic typefaces can include a number of optional ones. These ligatures can be used in justification, because they usually reduce the width of the words.
+Some Arabic fonts, following the writing styles that—either occasionally or always—use special shapes when joining certain letters, provide a rich number of ligatures. These ligatures give can be used in paragraph justification, since they usually reduce the widths of the words.
 
-**TODO**
+![](https://www.dropbox.com/s/fm23gxk8ttm0uqd/different-ligatures.jpeg?dl=1)
+
+**Figure 4:** Various ligatures reducing the widths of the words
+
+But existence of the ligatures in a font does not mean that they can be used freely. A font my provide some of its ligatures for creating an artistic style, which would be unsuitable for text requiring optimum legibility.
+
+For that reason, the user should be able to select which sets of ligatures can be used for justification. Fonts can offer predefined sets of ligatures to simplify this process.
 
 ### Kashida
 
