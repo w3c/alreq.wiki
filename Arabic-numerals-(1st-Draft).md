@@ -13,7 +13,7 @@ There are  mostly two families of numerals in Arabic script. One  known as Weste
 
 > TODO here in some words, historical considerations about the origin of these three families and why they differ, although they have the same indian origin.
 
-The first line above lists digits which are mostly used in western  Arabic regions (Maghreb),  while the second lists digits used in most Middle-East countries. Persian (and Urdu) mostly uses the third category, even though some fonts may not distinguish between the changing glyphs.
+The first line above lists digits which are mostly used in western  Arabic regions (Maghreb),  while the second lists digits used in most Middle-East countries. Persian (and Urdu) mostly uses the third category, even though some fonts may not distinguish between the changing glyph.
 
 Arabic numbers are written left to right, and are read in Arabic in different ways
 * almost from right to left
@@ -28,9 +28,9 @@ Arabic numbers are written left to right, and are read in Arabic in different wa
   423 four hundreds and three and twenty  
 23423 (three and twenty) thousands and four hundreds and three and twenty  
 
-Although this is about how different languages read their texts, but numbers might be written in all letters (cf. money an payment documents, checks etc.) and this is worth to mention.
+Although this is about how different languages read their texts, numbers might be written in all letters (cf. money an payment documents, checks etc.) and this is worth to mention.
 
-Numbers has an impact in Bidi texts. They are classified "Weak Characters" with regards to Bidi algorithm (with other associated Characters like math or financial symbols).  This means that a particular attention should be given to them.
+Numerals do not always appear alone, and could come with other characters like financial symbols, fraction sign,  decimals and/or thousands signs. A particular attention is needed here. Firstly, numbers have a weak directionality with regards to Bidi algorithm and secondly, the placement of the accompanying signs and symbols is dependent on regions.
 
 > Other topics to talk about: keyboards layout WRT regions, which digits are used by default in different OS/Applications ...
 
