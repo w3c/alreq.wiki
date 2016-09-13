@@ -94,7 +94,15 @@ Another preference is avoiding multiple kashidas in a single word.
 
 ### Tatweel
 
-**TODO**
+Tatweel is a dual-joining character that can be inserted between two joined letters to widen their connection. In The Unicode Standard, tatweel is represented as U+0640 Arabic Tatweel (ـ)
+
+![](https://www.dropbox.com/s/4gt59jkxhecjsa0/tatweel.svg?dl=1)
+
+**Figure 9:** Tatweel
+
+Tatweel extends letter connections in a fashion similar to kashida, but in a much more limited way. It is a character that has to be in the text or inserted like other characters. It has a predefined width, like any other character.
+
+Yet it is much simpler to implement, since it acts like normal Arabic characters and does not require special treatment. For this reason, it can be considered useful specially in constrained implementations like fixed-width environments.
 
 ### Combination of the Mechanisms
 
