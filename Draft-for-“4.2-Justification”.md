@@ -62,7 +62,35 @@ For that reason, the user should be able to select which sets of ligatures can b
 
 ### Kashida
 
-**TODO**
+Kashida refers to extending the horizontal connection between joined letters.
+
+![](https://www.dropbox.com/s/wg09gen6jt4n6ns/kashida.png?dl=1)
+
+**Figure 5:** Two words extended with kashida.
+
+This is a feature deeply related with the cursive nature of Arabic script. Kashida is an interesting tool for paragraph justification. It is more flexible than alternative letter shapes and ligatures, because it is not restricted to a limited number of predefined widths. At the same time, it has relatively less effect on the text color than spacing.
+
+But a proper implementation of kashida involves a number of limitations and considerations.
+
+Excessive use of kashida or applying very long kashidas results in uneven color. Also, horizontal or vertical proximity of numerous kashida creates an unnatural color.
+
+![](https://www.dropbox.com/s/yagbpooxw8r0xax/too-much-kashida.png?dl=1)
+
+**Figure 6:** Unpleasant result of excessive use of kashida.
+
+Kashida is not always straight. Some fonts may require curvilinear kashidas, which require more advanced implementations.
+
+![](https://www.dropbox.com/s/2a2hs6a8w1j9bud/curvilinear-kashida.gif?dl=1)
+
+**Figure 7:** Curvilinear kashida
+
+Typographers can have preferred places for applying kashidas. In other words, instead of applying kashida between every joined pair of letters, they want it at certain joins.
+
+![](https://www.dropbox.com/s/b176gh8wb3jivh5/tanzil.png?dl=1)
+
+**Figure 8:** There are multiple joins in this word, but only one is selected for kashida.
+
+Another preference is avoiding multiple kashidas in a single word.
 
 ### Tatweel
 
