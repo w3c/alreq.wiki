@@ -106,7 +106,11 @@ Yet it is much simpler to implement, since it acts like normal Arabic characters
 
 ### Combination of the Mechanisms
 
-**TODO**
+Each of the above six mechanisms have their own limitations and side effects. Utilizing only one of them for justifying paragraphs can create undesirable results. Multiple mechanisms can be used at the same time to work around their limitations and minimize their side effects.
+
+Since Arabic provides various mechanisms that can be used for justification, an advanced implementation that supports all or most of the above features can produce exemplary justifications. More limited applications can combine what is available.
+
+Preferences for each mechanisms can depend on the document and text and the preference of the typographers and users. Implementations can enable users to prioritize and control the mechanisms mentioned above.
 
 ***
 
