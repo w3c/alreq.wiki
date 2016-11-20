@@ -32,9 +32,9 @@ Numerals do not always appear alone, and could come with other characters like f
 
 A particular attention is needed here. Firstly, numbers have a weak directionality with regards to Bidi algorithm and secondly, the placement of the accompanying signs and symbols may depend on regions. Generally middle east vs. Maghreb. This is not to mention punctuation signs.
 
-* The % percent sign (U+0025) or the Arabic percent sign (U+066A) may be both used with Arabic script. May also be placed on the left or on the right of a number (١٢% or %١٢), with or without space (12 % or % 12) @@ images to put here @@
+* The % percent sign (U+0025) or the ٪ Arabic percent sign (U+066A) may both be used with Arabic script. May also be placed on the left or on the right of a number (١٢% or %١٢), with or without space (12 % or % 12) @@ images to put here @@
 
-* The decimal and thousand sign are indifferently the dot `.` or the comma `,` (1,234.45 or 1.234.45) @@images here @@. The thousand sign may also be a single space (1 234,45) etc. 
+* The decimal and thousand sign are indifferently the dot `.` or the comma `,` (1,234.45 or 1.234,45) @@images here @@. The thousand sign may also be a single space (1 234,45) etc. 
 
 * The fractions could be written, for a one-half say,  1/2, 1\2 or 2\1 
 
