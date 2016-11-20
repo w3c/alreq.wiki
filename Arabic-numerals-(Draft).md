@@ -15,7 +15,7 @@ There are  mostly two families of numerals in Arabic script. One  known as Weste
 
 The first line above lists digits which are mostly used in western  Arabic regions (Maghreb),  while the second lists digits used in most Middle-East countries. Persian (and Urdu) mostly uses the third category, even though some fonts may not distinguish between the changing glyph.
 
-An important fact to note here is the bidirectional category of these numbers (General Bidi behavior of numbers will be discussed later)
+An important fact to note here is the bidirectional category of these numbers. 
 * Western digits (U+0030..U+0039) are of category "EN - European number",
 * Arabic-digit indic (U+0660..U+0669) are "AN - Arabic number",
 * Extended Arabic-digit indic U+06F0..U+06F9) are classified "EN - European number", differently from their counterpart above
