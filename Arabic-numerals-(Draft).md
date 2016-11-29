@@ -22,11 +22,11 @@ An important fact to note here is the bidirectional category of these numbers.
 
 The difference in bidi category between Arabic-Indic digits and Eastern Arabic-Indic digits is due to the difference in bidi behavior desired in Arabic vs. Persian. 
 
-As a consequence, "a _5_ b", say, will give (in RTL context) :
-* "a ۵ b", in case of Eastern Arabic-Indic digits
-* "b ٥ a" "Five is written ٥ in English", in case of Arabic-Indic digits
+As a consequence, a sentence like "Five is written ۵ in Iran and ٥ in Egypt", say, will give (in RTL context) :
 
-which may seem weird/surprising if the digits in question have the same shape.
+"‫Five is written ۵ in Iran and ٥ in Egypt‬"
+
+which may seem weird/surprising
 
 Numerals do not always appear alone, and sometime come with other characters like financial symbols, fraction sign, decimals and/or thousands signs (excluding math expressions here). Note that there are Arabic purcent sign `٪` (U+066A), Arabic decimal separator `٫` (U+66B) and Arabic thousands separator `٬` (U+066C), mostly used with Arabic-Indics. Numerals can also come "separated" by (or mixed with) space or other signs (e.g. phone numbers `+12 34 56 78 89`, cars licence plate like `123 د‎ 4 ` etc.
 
