@@ -37,9 +37,7 @@ A particular attention is needed here. Firstly, numbers have a weak directionali
 * Arabic decimal and thousand sign obey to the same rule as for European numbers ( ١٬٢٣٤٫٥٦ ).
 European signs are used with European numbers (1.234,56 or 1,234.56). 
 
-indifferently the dot `.` sign or the comma `,` (1,234.45 or 1.234,45) @@images here @@. 
-
-* The fractions could be written, for a one-half say,  1/2, 1\2 or 2\1 
+* The fractions could be written, for a one-half say,  @@ 1/2 or 2/1 @@
 
 Issues :
 
@@ -48,7 +46,7 @@ Issues :
 
 * etc.
 
-Note: We do not mention math expression. See @@ elsewhere @@
+Note: We do not mention math expression. @@ See elsewhere @@
 
 
 
