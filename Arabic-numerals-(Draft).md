@@ -23,8 +23,8 @@ An important fact to note here is the bidirectional category of these numbers.
 The difference in bidi category between Arabic-Indic digits and Eastern Arabic-Indic digits is due to the difference in bidi behavior desired in Arabic vs. Persian. 
 
 As a consequence, "a _5_ b", say, will give (in RTL context) :
-* "b ۵ a", in case of Eastern Arabic-Indic digits
-* "a ٥ b", in case of Arabic-Indic digits
+* "a ۵ b", in case of Eastern Arabic-Indic digits
+* "b ٥ a" "Five is written ٥ in English", in case of Arabic-Indic digits
 
 which may seem weird/surprising if the digits in question have the same shape.
 
