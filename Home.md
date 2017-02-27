@@ -1,3 +1,3 @@
-Welcome to the alreq wiki!
+Welcome to the ALReq wiki!
 
-i'm an admin, but i'm testing this.
+We use the wiki space for drafting and all material here is considered internal to the working group.
