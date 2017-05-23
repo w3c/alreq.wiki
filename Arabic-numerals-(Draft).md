@@ -13,16 +13,26 @@ There are  mostly two families of numerals in Arabic script. One known as Europe
 
 > TODO here in some words, historical considerations about the origin of these three families and why they differ, although they have the same indian origin.
 
-Digits on the first row are used in North-West Africa, while the digits on the second row are used in most Middle-East countries. Persian (and Urdu) mostly uses the third category.
+Digits on the first row are predominant in Western Arabic regions, while the second row digits are used in most Middle-East countries, sometime along with the former. Persian (and Urdu) mostly uses the third category.
 
-Arabic numbers are written with the lowest significant digit to the right and the highest digit to the left. That arrangement is identical to the Western one, even though Arabic script is written from right to left. Numbers with many digits may use delimiters for decimal part and thousands separator (See bellow).
+Arabic numbers are written with the lowest significant digits to the right and the highest digits to the left. That arrangement is identical to the Western one, even though Arabic script is written from right to left. Numbers with many digits may use delimiters for the decimal part and thousands separator.
+
+Western digits use comma (U+002C) and full stop (U+002E) as decimal or thousands separator
+* 1.234,5 in Western (francophone) regions
+* 1,234.5 in Middle-East (anglophone) regions
+Thin space (U+2009) or narrow no-break space (U+202F) may also be used as thousands separator.
+
+Arabic-indic numerals use two specific separators : 
+* Arabic Decimal Separator ٫ (U+066B) like comma 
+* Arabic Thousand Separator ٬ (U+066B) 
+* Example : ١٬٢٣٤٫٥
 
 An important fact to note here is the bidirectional category of these numbers. 
 * European Digits (U+0030..U+0039) are of category "EN - European number",
 * Arabic-Indic Digits (U+0660..U+0669) are "AN - Arabic number",
 * Extended Arabic-Indic Digits (U+06F0..U+06F9) are classified "EN - European number", differently from their counterpart just above. 
 
-The difference in bidi category between Arabic-Indic digits and Eastern Arabic-Indic digits is due to the difference in bidi behavior desired in Arabic vs. Persian. (TODO, the origine of this décision.)
+The difference in bidi category between Arabic-Indic digits and Eastern Arabic-Indic digits is due to the difference in bidi behavior desired in Arabic vs. Persian. (TODO, the origine of this decision.)
 
 As a consequence, a sentence like "Five is written ۵ in Iran and ٥ in Egypt", say, will give (in RTL context) :
 
@@ -30,10 +40,10 @@ As a consequence, a sentence like "Five is written ۵ in Iran and ٥ in Egypt", 
 
 which may seem weird/surprising
 
-### Arabic Numerals in other usagas
-Numbers do not always appear alone, and may come with other characters like financial symbols, fraction sign, decimals and/or thousands signs (excluding math expressions here). Note that there are Arabic purcent sign `٪` (U+066A), Arabic decimal separator `٫` (U+66B) and Arabic thousands separator `٬` (U+066C), mostly used with Arabic-Indics. Numerals can also come "separated" by (or mixed with) space or other signs (e.g. phone numbers `+12 34 56 78 89`, cars licence plate like `123 د‎ 4 ` etc.
+### Arabic Numerals and other usages
+Numbers do not always appear alone, and may come with other characters like financial symbols, fraction sign, decimals and/or thousands signs (excluding math expressions here). Note that there are Arabic percent/permille sign `٪`(U+066A) and `؉` (U+0609), Arabic decimal separator `٫` (U+66B) and Arabic thousands separator `٬` (U+066C), mostly used with Arabic-Indics. Numerals can also come "separated" by (or mixed with) space or other signs (e.g. phone numbers `+12 34 56 78 89`, cars licence plate like `123 د‎ 4 ` etc.
 
-A particular attention is needed here. Firstly, numbers have a weak directionality with regards to Bidi algorithm and secondly, the placement of the accompanying signs and symbols may depend on regions. Generally Middle East vs. North-West Africa. This is not to mention punctuation signs.
+A particular attention is needed here. Firstly, numbers have a weak directionality with regards to Bidi algorithm  and secondly, the placement of the accompanying signs and symbols may depend on regions. Generally Middle East vs. North-West Africa. This is not to mention punctuation signs.
 
 * The percent sign is to be placed on the left after the number (٪١٢ not ١٢٪), without space (٪ ١٢). With European numbers, the % percent sign is sometime used. @@ images to put here @@
 
