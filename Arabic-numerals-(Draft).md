@@ -6,21 +6,23 @@
 >     Issues related to families (fonts, keyboards, etc.)
 >     What else...
 
-There are  mostly two families of numerals in Arabic script. One known as European digits aka as Arabic Digits (Unicode range U+0030-U+0039), the second is Arabic-Indic digits (Unicode range U+0660-U+0669). The latter is further gave another sub-notation called Persian/Urdu digits, aka Extended Arabic-Indic digits (Unicode range U+06F0-U+06F9), in which digits 4, 5 and 6 have another glyph. The following table summarizes those families  
-> (TO DO may be put a bigger table with Unicode values/names for each character).
+### Arabic Numeral Writing
+There are  mostly two families of numerals in Arabic script. One known as European digits aka as Arabic Digits (Unicode range U+0030-U+0039), the second is Arabic-Indic Digits (Unicode range U+0660-U+0669). The latter further gave another sub-notation for Persian/Urdu digits, the Extended (or eastern) Arabic-Indic Digits (Unicode range U+06F0-U+06F9), in which digits 4, 5 and 6 have another glyph. The following table summarizes those families
 
 ![Arabic Numerals](https://github.com/ntounsi/alreq/blob/gh-pages/images/Arabic-numeral.png)
 
 > TODO here in some words, historical considerations about the origin of these three families and why they differ, although they have the same indian origin.
 
-The first line above lists digits which are mostly used in North-West Africa, while the second lists digits used in most Middle-East countries. Persian (and Urdu) mostly uses the third category.
+Digits on the first row are used in North-West Africa, while the digits on the second row are used in most Middle-East countries. Persian (and Urdu) mostly uses the third category.
+
+Arabic numbers are written with the lowest significant digit to the right and the highest digit to the left. That arrangement is identical to the Western one, even though Arabic script is written from right to left. Numbers with many digits may use delimiters for decimal part and thousands separator (See bellow).
 
 An important fact to note here is the bidirectional category of these numbers. 
-* Western digits (U+0030..U+0039) are of category "EN - European number",
-* Arabic-digit indic (U+0660..U+0669) are "AN - Arabic number",
-* Extended Arabic-digit indic U+06F0..U+06F9) are classified "EN - European number", differently from their counterpart above
+* European Digits (U+0030..U+0039) are of category "EN - European number",
+* Arabic-Indic Digits (U+0660..U+0669) are "AN - Arabic number",
+* Extended Arabic-Indic Digits (U+06F0..U+06F9) are classified "EN - European number", differently from their counterpart just above. 
 
-The difference in bidi category between Arabic-Indic digits and Eastern Arabic-Indic digits is due to the difference in bidi behavior desired in Arabic vs. Persian. 
+The difference in bidi category between Arabic-Indic digits and Eastern Arabic-Indic digits is due to the difference in bidi behavior desired in Arabic vs. Persian. (TODO, the origine of this décision.)
 
 As a consequence, a sentence like "Five is written ۵ in Iran and ٥ in Egypt", say, will give (in RTL context) :
 
@@ -28,7 +30,8 @@ As a consequence, a sentence like "Five is written ۵ in Iran and ٥ in Egypt", 
 
 which may seem weird/surprising
 
-Numerals do not always appear alone, and sometime come with other characters like financial symbols, fraction sign, decimals and/or thousands signs (excluding math expressions here). Note that there are Arabic purcent sign `٪` (U+066A), Arabic decimal separator `٫` (U+66B) and Arabic thousands separator `٬` (U+066C), mostly used with Arabic-Indics. Numerals can also come "separated" by (or mixed with) space or other signs (e.g. phone numbers `+12 34 56 78 89`, cars licence plate like `123 د‎ 4 ` etc.
+### Arabic Numerals in other usagas
+Numbers do not always appear alone, and may come with other characters like financial symbols, fraction sign, decimals and/or thousands signs (excluding math expressions here). Note that there are Arabic purcent sign `٪` (U+066A), Arabic decimal separator `٫` (U+66B) and Arabic thousands separator `٬` (U+066C), mostly used with Arabic-Indics. Numerals can also come "separated" by (or mixed with) space or other signs (e.g. phone numbers `+12 34 56 78 89`, cars licence plate like `123 د‎ 4 ` etc.
 
 A particular attention is needed here. Firstly, numbers have a weak directionality with regards to Bidi algorithm and secondly, the placement of the accompanying signs and symbols may depend on regions. Generally Middle East vs. North-West Africa. This is not to mention punctuation signs.
 
