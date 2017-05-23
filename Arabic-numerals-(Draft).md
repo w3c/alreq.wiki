@@ -24,7 +24,7 @@ Thin space (U+2009) or narrow no-break space (U+202F) may also be used as thousa
 
 Arabic-indic numerals use two specific separators : 
 * Arabic Decimal Separator ٫ (U+066B) like comma 
-* Arabic Thousand Separator ٬ (U+066B) 
+* Arabic Thousand Separator ٬ (U+066C) 
 * Example : ١٬٢٣٤٫٥
 
 An important fact to note here is the bidirectional category of these numbers. 
@@ -52,7 +52,7 @@ European signs are used with European numbers (1.234,56 or 1,234.56).
 
 * The fractions could be written, for a one-half say,  @@ 1/2 or 2/1 @@
 
-Issues :
+Other points :
 
 * How to know that a sign (space, comma ...) is a separator or a sign within a number? `12 34 56 78 90` is a phone number or a sequence of digits? Which may be inverted in RTL. A tip is to use a syntax like `12.34.56.78.90` or `12-34-56-78-90` for phones.
 * String like licence plate above `123 د‎ 4 ` would require a <bdo> tag or a control character, but this not always desirable.
@@ -64,5 +64,4 @@ Note: We do not mention math expression. @@ See elsewhere @@
 
 
 > Other topics to talk about: keyboards layout WRT regions, which digits are used by default in different OS/Applications
-
 ...
