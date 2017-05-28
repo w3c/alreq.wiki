@@ -43,7 +43,8 @@ which may seem weird/surprising
 ### Arabic Numerals and other usages
 Numbers do not always appear alone, and may come with other characters like financial symbols, fraction sign, decimals and/or thousands signs (excluding math expressions here). Note that there are Arabic percent/permille sign `٪`(U+066A) and `؉` (U+0609), Arabic decimal separator `٫` (U+66B) and Arabic thousands separator `٬` (U+066C), mostly used with Arabic-Indics. Numerals can also come "separated" by (or mixed with) space or other signs (e.g. phone numbers `+12 34 56 78 89`, cars licence plate like `123 د‎ 4 ` etc.
 
-A particular attention is needed here. Firstly, numbers have a weak directionality with regards to Bidi algorithm. For example, alongside a number, certain otherwise neutral characters, such as negative/positive sign, currency symbols, should be treated as part of the number rather than a neutral.
+A particular attention is needed here. Firstly, numbers have a weak directionality with regards to Bidi algorithm. For example, alongside a number, certain otherwise neutral characters, such as negative/positive sign, currency symbols, are likely to be treated as part of the number rather than a neutral.
+
 Secondly, the placement of the accompanying signs and symbols may depend on regions. Generally Middle East vs. North-West Africa. This is not to mention punctuation signs.
 
 * The percent sign is to be placed on the left after the number (٪١٢ not ١٢٪), without space (٪ ١٢). With European numbers, the % percent sign is sometime used. @@ images to put here @@
