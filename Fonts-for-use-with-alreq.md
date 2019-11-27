@@ -9,6 +9,9 @@ If particular features are not available when using Scheherazade, or a different
 * Lateef
 * Noto Sans Arabic
 
+**Kufi style**
+* Noto Kufi Arabic
+
 **Nastaliq style**
 * Awami Nastaliq
 
