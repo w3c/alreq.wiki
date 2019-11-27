@@ -5,12 +5,12 @@ Note that Scheherazade has [some smart OpenType features](https://software.sil.o
 If particular features are not available when using Scheherazade, or a different writing style is to be illustrated, the group approves of the use of the following fonts for Arabic/Persian text, because they are open and readily accessible. 
 
 **Naskh style:**
-Amiri
-Lateef
-Noto Sans Arabic
+* Amiri
+* Lateef
+* Noto Sans Arabic
 
 **Nastaliq style**
-Awami Nastaliq
+* Awami Nastaliq
 
 If examples using these fonts are not rendered using images, we will need to add a webfont to the document, however we should balance the utility of serving multiple webfonts with the image-based alternative - a webfont may not be justified for a single example.
 
